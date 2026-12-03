@@ -21,3 +21,6 @@ A simple JavaScript quiz game that runs in the browser console.
 
 ## Author
 Your Name
+
+<img width="1920" height="1080" alt="Screenshot (132)" src="https://github.com/user-attachments/assets/4caf4093-fd17-4094-a43e-85be2a72f073" />
+<img width="1920" height="1080" alt="Screenshot (131)" src="https://github.com/user-attachments/assets/efcabe8a-f6cf-4543-9ac2-1251f4ea2008" />
